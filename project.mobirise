@@ -1,0 +1,195 @@
+{
+  "settings": {
+    "name": "dexscreener-ai",
+    "currentPage": "index.html",
+    "theme": {
+      "name": "startm5",
+      "title": "StartM5",
+      "titlePreset": "StartM5",
+      "styling": {
+        "primaryColor": "#9fe870",
+        "secondaryColor": "#ffd7ef",
+        "successColor": "#3a341c",
+        "infoColor": "#320707",
+        "warningColor": "#a0e2e1",
+        "dangerColor": "#ffea64",
+        "mainFont": "Inter Tight",
+        "display1Font": "Inter Tight",
+        "display1Size": 5,
+        "display2Font": "Inter Tight",
+        "display2Size": 4,
+        "display5Font": "Inter Tight",
+        "display5Size": 2,
+        "display7Font": "Inter Tight",
+        "display7Size": 1.4,
+        "display4Font": "Inter Tight",
+        "display4Size": 1.4,
+        "isRoundedImages": true,
+        "isRoundedButtons": true,
+        "isLargeButtons": true,
+        "isGhostButtonBorder": true,
+        "underlinedLinks": false,
+        "isAnimatedOnScroll": false,
+        "isScrollToTopButton": false
+      }
+    },
+    "path": "@PROJECT_PATH@",
+    "versionFirst": "6.1.12",
+    "siteFonts": [
+      {
+        "css": "'Inter Tight', sans-serif",
+        "name": "Inter Tight",
+        "url": "https://fonts.googleapis.com/css?family=Inter+Tight:100,200,300,400,500,600,700,800,900,100i,200i,300i,400i,500i,600i,700i,800i,900i"
+      }
+    ],
+    "favicon": "@PROJECT_PATH@/assets/images/dex-screener-favicon-.png",
+    "robotsSwitcher": true,
+    "robotsText": "User-agent: *\nDisallow: /cgi-bin\nSitemap: https://dexscreener-ai.github.io/sitemap.xml/",
+    "sitemapSwitcher": true,
+    "siteUrl": "https://dexscreener-ai.github.io/",
+    "sitemapSwitcherAuto": "on",
+    "mbrsiteDomain": "rlnkoacyvn",
+    "imageResize": false,
+    "usedWebp": false,
+    "cookiesAlert": false,
+    "gdpr": false,
+    "uniqCompNum": 4,
+    "versionPublish": "6.1.12"
+  },
+  "pages": {
+    "index.html": {
+      "settings": {
+        "main": true,
+        "title": "DEX Screener - Home Official Website | DexScreener",
+        "meta_descr": "Discover Dexscreener, a real-time crypto analytics platform that tracks decentralized exchanges across multiple blockchains.",
+        "header_custom": "",
+        "footer_custom": "",
+        "html_before": ""
+      },
+      "components": [
+        {
+          "alias": false,
+          "_styles": {
+            "background-color": "@bgColor",
+            "padding-top": "(@paddingTop * 15px)",
+            "padding-bottom": "(@paddingBottom * 15px)",
+            "img": {
+              "object-fit": "contain",
+              "border-radius": "0 !important"
+            }
+          },
+          "_name": "image04",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"image03\" group=\"Image & Video\">\n    <mbr-parameters>\n        <header>Size</header>\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <header>Show/Hide</header>\n        <input type=\"checkbox\" title=\"Caption\" name=\"showText\">\n        <header>Background</header>\n        <input type=\"color\" title=\"Color\" name=\"bgColor\" value=\"#ffffff\">\n    </mbr-parameters>\n\n    <div class=\"image-block m-auto\">\n        <a href=\"https://dexscreener.com/\"><img src=\"@PROJECT_PATH@/assets/images/dex-screener-1.png\" alt=\"dexscreener\"></a>\n        <div mbr-if=\"showText\">\n            <p class=\"mbr-text mt-4 pb-4 align-center mbr-fonts-style\" mbr-theme-style=\"display-7\" data-app-selector=\".mbr-text\">\n                Unlock your true path!\n            </p>\n        </div>\n    </div>\n</section>",
+          "_cid": "vbQGUD2qDi",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {},
+          "_anchor": "image04-0"
+        },
+        {
+          "alias": false,
+          "_styles": {
+            "background-color": "@bgColor",
+            "padding-top": "(@paddingTop * 15px)",
+            "padding-bottom": "(@paddingBottom * 15px)",
+            "img": {
+              "object-fit": "contain",
+              "border-radius": "0 !important"
+            }
+          },
+          "_name": "image04",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"image03\" group=\"Image & Video\">\n    <mbr-parameters>\n        <header>Size</header>\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <header>Show/Hide</header>\n        <input type=\"checkbox\" title=\"Caption\" name=\"showText\">\n        <header>Background</header>\n        <input type=\"color\" title=\"Color\" name=\"bgColor\" value=\"#ffffff\">\n    </mbr-parameters>\n\n    <div class=\"image-block m-auto\">\n        <a href=\"https://dexscreener.com/\"><img src=\"@PROJECT_PATH@/assets/images/dex-screener-2.png\" alt=\"dexscreener\"></a>\n        <div mbr-if=\"showText\">\n            <p class=\"mbr-text mt-4 pb-4 align-center mbr-fonts-style\" mbr-theme-style=\"display-7\" data-app-selector=\".mbr-text\">\n                Unlock your true path!\n            </p>\n        </div>\n    </div>\n</section>",
+          "_cid": "vbQGURT6Wg",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {},
+          "_anchor": "image04-1"
+        },
+        {
+          "alias": false,
+          "_styles": {
+            "background-color": "@bgColor",
+            "padding-top": "(@paddingTop * 15px)",
+            "padding-bottom": "(@paddingBottom * 15px)",
+            "img": {
+              "object-fit": "contain",
+              "border-radius": "0 !important"
+            }
+          },
+          "_name": "image04",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"image03\" group=\"Image & Video\">\n    <mbr-parameters>\n        <header>Size</header>\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <header>Show/Hide</header>\n        <input type=\"checkbox\" title=\"Caption\" name=\"showText\">\n        <header>Background</header>\n        <input type=\"color\" title=\"Color\" name=\"bgColor\" value=\"#ffffff\">\n    </mbr-parameters>\n\n    <div class=\"image-block m-auto\">\n        <a href=\"https://dexscreener.com/\"><img src=\"@PROJECT_PATH@/assets/images/dex-screener-3.png\" alt=\"dexscreener\"></a>\n        <div mbr-if=\"showText\">\n            <p class=\"mbr-text mt-4 pb-4 align-center mbr-fonts-style\" mbr-theme-style=\"display-7\" data-app-selector=\".mbr-text\">\n                Unlock your true path!\n            </p>\n        </div>\n    </div>\n</section>",
+          "_cid": "vbQGV4wUKO",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {},
+          "_anchor": "image04-2"
+        },
+        {
+          "alias": false,
+          "_styles": {
+            "& when not (@fullScreen)": {
+              "padding-top": "(@paddingTop * 1rem)",
+              "padding-bottom": "(@paddingBottom * 1rem)"
+            },
+            "& when (@bg-type = \"color\")": {
+              "background-color": "@bg-value"
+            },
+            "& when (@bg-type = \"image\")": {
+              "background-image": "url(@bg-value)"
+            },
+            ".mbr-fallback-image.disabled": {
+              "display": "none"
+            },
+            ".mbr-fallback-image": {
+              "display": "block",
+              "background-size": "cover",
+              "background-position": "center center",
+              "width": "100%",
+              "height": "100%",
+              "position": "absolute",
+              "top": "0",
+              "& when (@bg-type = 'video')": {
+                "background-image": "url(@fallBackImage)"
+              }
+            },
+            ".card-wrapper": {
+              "background": "@wrapBgColor",
+              "@media (max-width: 767px)": {
+                "padding": "2rem 1.5rem"
+              },
+              "@media (min-width: 768px) and (max-width: 991px)": {
+                "padding": "2.25rem"
+              },
+              "@media (min-width: 992px)": {
+                "padding": "4rem"
+              }
+            },
+            ".mbr-text, .mbr-section-btn": {
+              "color": "#000000",
+              "text-align": "left"
+            },
+            ".card-title, .card-box": {
+              "text-align": "left",
+              "color": "#000000"
+            }
+          },
+          "_name": "article07",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"article07\" group=\"Article\" data-bg-video=\"{{bg.type == 'video' && bg.value.url}}\" mbr-class=\"{\n    'mbr-fullscreen': fullScreen,\n    'mbr-parallax-background': bg.parallax}\">\n  <mbr-parameters>\n    <header>Size</header>\n    <input type=\"checkbox\" title=\"Full Screen\" name=\"fullScreen\">\n    <input type=\"checkbox\" title=\"Full Width\" name=\"fullWidth\">\n    <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" step=\"1\" value=\"5\">\n    <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" step=\"1\" value=\"5\">\n    <input type=\"range\" inline title=\"Content Width\" name=\"contentWidth\" min=\"8\" max=\"12\" step=\"1\" value=\"10\">\n    <header>Show/Hide</header>\n    <input type=\"checkbox\" title=\"Title\" name=\"showTitle\" checked>\n    <input type=\"checkbox\" title=\"Subtitle\" name=\"showSubtitle\" checked>\n    <input type=\"checkbox\" title=\"Text\" name=\"showText\" checked>\n    <input type=\"checkbox\" title=\"Buttons\" name=\"showButtons\">\n    <input type=\"color\" title=\"Wrap Bg\" name=\"wrapBgColor\" value=\"#ffffff\">\n    <header>Background</header>\n    <fieldset type=\"background\" name=\"bg\" parallax>\n      <input type=\"image\" title=\"Image\" value=\"../_images/background1.jpg\" parallax>\n      <input type=\"color\" title=\"Color\" value=\"#edefeb\" selected>\n      <input type=\"video\" title=\"Video\" value=\"https://vimeo.com/428046504\">\n    </fieldset>\n    <header condition=\"bg.type === 'video'\">Fallback Image</header>\n    <input type=\"image\" title=\"Fallback Image\" value=\"../_images/background1.jpg\" name=\"fallBackImage\" condition=\"bg.type === 'video'\">\n    <input type=\"checkbox\" title=\"Overlay\" name=\"overlay\" condition=\"bg.type !== 'color'\" checked>\n    <input type=\"color\" title=\"Overlay Color\" name=\"overlayColor\" value=\"#ffffff\" condition=\"overlay && bg.type !== 'color'\">\n    <input type=\"range\" inline title=\"Opacity\" name=\"overlayOpacity\" min=\"0\" max=\"1\" step=\"0.1\" value=\"0.3\" condition=\"overlay && bg.type !== 'color'\">\n  </mbr-parameters>\n\n  <div class=\"mbr-fallback-image disabled\" mbr-if=\"bg.type == 'video'\"></div>\n  <div class=\"mbr-overlay\" mbr-if=\"overlay && bg.type!== 'color'\" mbr-style=\"{'opacity': overlayOpacity, 'background-color': overlayColor}\"></div>\n  <div mbr-class=\"{'container': !fullWidth, 'container-fluid': fullWidth}\">\n    <div class=\"row justify-content-center\">\n      <div class=\"card col-md-12 col-lg-{{contentWidth}}\">\n        <div class=\"card-wrapper\">\n          <h3 class=\"card-title mbr-fonts-style mbr-white mt-3 mb-4\" mbr-theme-style=\"display-2\" mbr-if=\"showTitle\" data-app-selector=\".card-title, .card-box\">\n            <b><a href=\"https://dexscreener.com/\" class=\"text-primary\">DEX Screener</a> - Home Official Website | DexScreener</b></h3>\n          <div class=\"row card-box align-left\">\n            <div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b><a href=\"https://dexscreener.com/\" class=\"text-primary\">DexScreener</a>: A Comprehensive Guide to Real-Time Crypto Data and Analytics</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">In the fast-paced world of cryptocurrency trading, having access to accurate, real-time data is crucial for making informed decisions. Dexscreener is a platform that has emerged as a powerful tool for traders, offering in-depth analytics and comprehensive views of decentralized exchanges (DEXs). In this article, we'll explore what Dexscreener is, how it works, its features, and why it has become an essential resource for cryptocurrency enthusiasts and traders.<br><br><b>What is <a href=\"https://dexscreener.com/\" class=\"text-primary\">Dexscreener </a>?</b><br><a href=\"https://dexscreener.com/\" class=\"text-primary\">Dexscreener </a>is a real-time analytics platform designed to track and visualize data from decentralized exchanges. It aggregates market data from a variety of DEXs across multiple blockchain networks, providing users with up-to-date information on token prices, liquidity, volume, trades, and more. The platform is particularly useful for traders who prefer the decentralized nature of DEXs (<b>like Uniswap, PancakeSwap, SushiSwap, etc.</b>) over centralized exchanges (CEXs), but still need a powerful and efficient tool to monitor markets and execute trades.<br><br>One of the key features of Dexscreener is its ability to consolidate data from a wide array of DEXs into a single user-friendly interface, allowing users to track tokens across different blockchains and liquidity pools with ease.<br><br><b>Key Features of <a href=\"https://dexscreener.com/\" class=\"text-primary\">Dexscreener</a><br></b><br><b>1. Multi-Chain Support :-</b><br><a href=\"https://dexscreener.com/\" class=\"text-primary\">Dexscreener </a>supports a variety of blockchains, including Ethereum, Binance Smart Chain (BSC), Avalanche, Fantom, Polygon, Solana, and more. This multi-chain support allows traders to access a vast range of tokens and markets across different ecosystems, without needing to switch between different platforms.<br><br><b>2. Real-Time Data :-</b><br><a href=\"https://dexscreener.com/\" class=\"text-primary\">Dexscreener </a>updates market data in real time, providing the latest prices, trading volumes, liquidity, and historical data. For traders, this is essential as the crypto market is highly volatile, and real-time insights can make the difference between a profitable and losing trade.<br><br><b>3. Token Pair and Market Tracking :-<br></b>With <a href=\"https://dexscreener.com/\" class=\"text-primary\">Dexscreener</a>, users can easily track token pairs, view historical performance, and compare different assets. The platform supports advanced charting features, allowing users to study price trends and market depth in detail. Whether you’re looking for new trading opportunities or monitoring ongoing trades, Dexscreener makes it easy to find the right information.<br><br><b>4. Advanced Charting Tools :-<br></b>Dexscreener offers advanced charting tools for traders, which are essential for technical analysis. Users can access various chart types (line, candlestick, OHLC) and overlay technical indicators to analyze market trends and potential price movements. This helps traders make informed decisions based on historical data and market patterns.<br><br><b>5. Token Information and Metadata :-<br></b>Dexscreener provides in-depth information on each token, including contract addresses, liquidity pools, trading volume, price history, and even tokenomics. This metadata helps users assess the health and potential of a token before making any investment decisions.<br><br><b>6. Customizable Watchlists and Alerts :-<br></b>Users can create watchlists of tokens they are interested in tracking and set up custom alerts for price changes, volume spikes, or liquidity movements. This ensures that traders never miss an important market event.<br><br><b>7. Integrated Portfolio Tracking :-</b><br>For users who want to track their investments, Dexscreener offers portfolio management tools. By connecting their wallets, traders can monitor their holdings across different tokens and see real-time portfolio performance.<br><br><b>8. Liquidity Pool Insights :-<br></b>Dexscreener provides data on liquidity pools, including the amount of liquidity in each pool and the volume of trades occurring within them. This is crucial for determining the stability and profitability of a token pair, especially for liquidity providers who earn fees from trades within these pools.<br><br><b>9. Token Swap Integration :-<br></b>The platform also integrates with DEXs, allowing users to directly execute trades and swaps from within Dexscreener, making it an all-in-one tool for market analysis and trading.<br><br><b>How <a href=\"https://dexscreener.com/\" class=\"text-primary\">Dexscreener </a>Benefits Crypto Traders<br>1. Better Decision-Making :-</b><br>The real-time data and advanced charting tools on Dexscreener enable traders to make better-informed decisions. Whether it’s identifying price trends, analyzing market depth, or tracking token performance, having access to accurate data is critical for maximizing profits and minimizing risks.<br><br><b>2. Enhanced Market Transparency :-</b><br>One of the biggest advantages of Dexscreener is that it enhances transparency in the decentralized market. Since DEXs often operate without centralized oversight, the platform provides a way for traders to access all relevant market data in a clear and easy-to-understand format.<br><br><i><b>3. Tracking Tokens Across Multiple Blockchains :-<br></b></i>With the rise of multi-chain ecosystems in the cryptocurrency space, it can be challenging to keep track of tokens across various blockchains. Dexscreener's multi-chain support solves this problem, enabling users to monitor markets from multiple ecosystems seamlessly.<br><br><b>4. Access to Hidden Gems :-<br></b>Decentralized exchanges often feature new and lesser-known tokens that may not be available on centralized exchanges. Dexscreener’s ability to track emerging tokens and market trends helps traders discover these \"hidden gems\" before they gain widespread attention.<br><br><b>5. Low Fees and No Centralized Control :-</b><br>Trading on decentralized exchanges often comes with lower fees compared to centralized exchanges, and Dexscreener helps users take advantage of this by providing them with the necessary tools to navigate the DEX ecosystem.<br><br><b>6. Comprehensive Historical Data :-<br></b>Access to historical data is invaluable for long-term traders who want to analyze trends over time. Dexscreener’s data archive makes it easy to review past market behavior, study price fluctuations, and make predictions based on patterns.<br><br><b>How to Use <a href=\"https://dexscreener.com/\" class=\"text-primary\">Dexscreener</a><br>1. Sign Up and Access the Platform :-</b><br><a href=\"https://dexscreener.com/\" class=\"text-primary\">Dexscreener </a>is accessible through its website. While the platform can be used for free, signing up may offer additional features like saving watchlists and setting price alerts.<br><br><b>2. Connect Your Wallet :-</b><br>For those looking to track their investments or interact directly with DEXs, connecting a wallet (like MetaMask or Trust Wallet) is recommended. This allows you to view real-time updates on your holdings and transactions.<br><br><b>3. Explore Token Data :-</b><br>Once on the platform, users can search for tokens by name or contract address to view real-time data, charts, and other relevant information. Dexscreener also allows users to filter tokens based on liquidity, volume, or price.<br><br><b>4. Track Market Trends :-</b><br>The platform’s advanced charting tools and market insights allow users to study price action, volume, and other technical indicators. This data can be used to make more informed trading decisions.<br><br><b>5. Set Alerts and Watchlists :-</b><br>Users can create personalized watchlists for tokens they want to monitor and set up alerts to notify them of significant price or volume changes. This ensures that you stay up-to-date on the assets that matter most to you.<br><br><b>Conclusion</b><br>Dexscreener has become a go-to tool for crypto traders and enthusiasts looking for real-time, multi-chain data on decentralized markets. Whether you're a beginner or an experienced trader, the platform’s powerful features, such as advanced charting, liquidity pool analysis, and portfolio tracking, provide all the tools necessary for navigating the complex world of decentralized exchanges.<br> By consolidating data from multiple blockchains and DEXs, Dexscreener empowers users to make informed, data-driven decisions in an increasingly decentralized and dynamic market.</p>\n              </div>\n            </div>\n            \n            \n            \n          </div>\n          <div mbr-buttons mbr-theme-style=\"display-7\" class=\"mbr-section-btn\" mbr-if=\"showButtons\" data-toolbar=\"-mbrBtnMove\">\n            <a class=\"btn btn-primary\" href=\"https://mobiri.se\" data-app-placeholder=\"Type Text\">Start Now</a>\n          </div>\n        </div>\n      </div>\n    </div>\n  </div>\n</section>",
+          "_cid": "vbQGW7bpwD",
+          "_anchor": "article07-3",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {}
+        }
+      ]
+    }
+  }
+}
